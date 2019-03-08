@@ -8,19 +8,19 @@ Non-functional requirements address security, privacy, availability, scalability
 
 ## 3.1. Terminology
 
-A user agent (UA) is a web browser on a user’s PC, smartphone, tablet and so on, which is connected to a local network.
+A **user agent (UA)** is a web browser on a user’s PC, smartphone, tablet and so on, which is connected to a local network.
 
-A device is in the same local network as the UA, capable of HTTPS/WSS server, compliant with the requirements described in this section below.
+A **device** is in the same local network as the UA, capable of HTTPS/WSS server, compliant with the requirements described in this section below.
 
-A web service is hosted on the internet and whose frontend page is loaded on the UA, which accesses to the device with HTTPS or WSS on the local network.
+A **web service** is hosted on the internet and whose frontend page is loaded on the UA, which accesses to the device with HTTPS or WSS on the local network.
 
-A Web PKI certificate is a TLS server certificate which can chain up to a root CA (Certificate Authority) trusted by the UA (preinstalled on the UA).
+A **Web PKI certificate** is a TLS server certificate which can chain up to a root CA (Certificate Authority) trusted by the UA (preinstalled on the UA).
 
-A non-Web PKI certificate is a TLS server certificate which cannot chain up to the root CA, or a self-signed certificate.
+A **non-Web PKI certificate** is a TLS server certificate which cannot chain up to the root CA, or a self-signed certificate.
 
-A public CA is a CA which issues Web PKI certificates.
+A **public CA** is a CA which issues Web PKI certificates.
 
-A private CA is a CA which issues non-Web PKI certificates.
+A **private CA** is a CA which issues non-Web PKI certificates.
 
  
 ## 3.2. Functional Requirements
