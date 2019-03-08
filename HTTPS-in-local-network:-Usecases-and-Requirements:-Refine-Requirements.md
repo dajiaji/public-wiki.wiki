@@ -1,3 +1,19 @@
+# Overview of the draft updates 
+
+- Terminology
+- Functional requirements
+    - Guarantee of Device Trustworthiness
+    - Device Identification
+    - Notice to User and User’s Approval 
+    - Certificate Management
+    - Device Discovery
+- Non-functional requirements
+    - Security
+    - Privacy
+    - User Experience
+    - Availability
+    - Scalability
+
 # 3. Requirements
 
 This section outlines functional and non-functional requirements of HTTPS/WSS usage in local network represented in #2 Use cases.
@@ -48,15 +64,7 @@ The web service loaded on the UA should not be able to access the device without
 - When the web service requests the UA to access the device in local network, the UA shall show a popup window to get the user’s approval and shall permit the access only if the user approve the access.
 - When the device does not use a Web PKI certificate for HTTPS/WSS communication, the UA shall have a way to get user’s approval to trust an alternative identifier (e.g., non-Web PKI certificate, PSK, RPK).
 
-### 3.2.4. Device Discovery
-
-As described in UC-02 and UC-03, the web service may not know the device URL in advance. In this case, the UA shall meet the following requirements:
-
-- The UA shall be able to discover the presence of devices in the same local network.
-- The UA shall be able to obtain the endpoint URL of the device which has the scheme https: or wss:.
-- When the UA find multiple devices, the UA shall be able to show the selector interface to show the list of the devices and allow the user to select one specific device.
-
-### 3.2.5. Certificate Management
+### 3.2.4. Certificate Management
 
 When the device gets and uses a TLS server certificate for HTTPS or WSS communication, the CA, UA and the device shall meet the following requirements:
 
@@ -64,6 +72,13 @@ When the device gets and uses a TLS server certificate for HTTPS or WSS communic
 - The UA shall be able to detect the revocation of the device’s certificate.
 - The device shall be able to refresh the certificate at any time.
 
+### 3.2.5. Device Discovery
+
+As described in UC-02 and UC-03, the web service may not know the device URL in advance. In this case, the UA shall meet the following requirements:
+
+- The UA shall be able to discover the presence of devices in the same local network.
+- The UA shall be able to obtain the endpoint URL of the device which has the scheme https: or wss:.
+- When the UA find multiple devices, the UA shall be able to show the selector interface to show the list of the devices and allow the user to select one specific device.
  
 ## 3.3. Non-Functional Requirements
 
