@@ -1,6 +1,7 @@
 # Overview of the new requirements section 
 
 - Terminology
+    - 要追加・修正
 - Functional requirements
     - Guarantee of Device Trustworthiness
         - PAKEやWeb PKIも候補に入るように。
