@@ -27,14 +27,12 @@ A **private CA** is a CA which issues non-Web PKI certificates.
 
 ### 3.2.1. Guarantee of Device Trustworthiness
 
-The UA access the device with TLS (HTTPS or WSS) in all of the use cases described in Section 2. If the UA cannot trust the device’s TLS server certificate, the UA shows a warning message which means the device cannot be trusted or dangerous. To avoid it, the device shall have a way to prove its trustworthiness to the UA.
-
-Getting a Web PKI certificate is one of the ways to prove the device trustworthiness but the Web PKI certificate is only for global unique domains, which must be registered in public DNS servers. Therefore, if you want to use a memorable simple private domain name (e.g., “myprinter.local”) or do not want to register the device name to the public DNS server because of privacy concerns, you had better not use the Web PKI certificate for the device. Considering this, the device and the UA shall meet the following requirement:
+The UA access the device with HTTPS/WSS in all of the use cases above. If the UA cannot trust the device’s TLS server certificate, the UA shows a warning message which means the device cannot be trusted or dangerous. To avoid it, the device shall have a way to prove its trustworthiness to the UA. Getting a Web PKI certificate is one of the ways to prove the device trustworthiness but the Web PKI certificate is only for global unique domains, which must be registered in public DNS servers. Therefore, if you want to use a memorable simple private domain name (e.g., “myprinter.local”) or do not want to register the device name to the public DNS server because of privacy concerns, you had better not use the Web PKI certificate for the device. Considering this, the device and the UA shall meet the following requirement:
 
 - The device and/or the UA shall have one of the following features or methods:
-- The device has a Web PKI certificate (The device have a way to get and use a Web PKI certificate).
-- The device has a non-Web PKI certificate which can be regarded as a trusted one by the UA based on the user and/or the web service’s approval (The device has a way to get and use a non-Web PKI certificate and the UA has some ways to regard the certificate as a trusted one with complementary methods (e.g., the user and/or the web service’s approval).
-- The device does not have a certificate but the UA has a way to validate and trust the device without any certificates (e.g., by using a PSK (pre-shared key) or an RPK (raw public key), which is shared to the UA with a secure way).
+    - The device has a Web PKI certificate (The device have a way to get and use a Web PKI certificate).
+    - The device has a non-Web PKI certificate which can be regarded as a trusted one by the UA based on the user and/or the web service’s approval (The device has a way to get and use a non-Web PKI certificate and the UA has some ways to regard the certificate as a trusted one with complementary methods (e.g., the user and/or the web service’s approval).
+    - The device does not have a certificate but the UA has a way to validate and trust the device without any certificates (e.g., by using a PSK (pre-shared key) or an RPK (raw public key), which is shared to the UA with a secure way).
 
 ### 3.2.2. Device Identification
 
