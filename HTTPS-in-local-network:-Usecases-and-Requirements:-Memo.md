@@ -1,4 +1,4 @@
-# Overview of the draft updates 
+# Overview of the new requirements section 
 
 - Terminology
 - Functional requirements
