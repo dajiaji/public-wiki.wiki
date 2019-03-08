@@ -2,17 +2,27 @@
 
 - Terminology
 - Functional requirements
-    - Guarantee of Device Trustworthiness: PAKEやWeb PKIも候補に入るように。
-    - Device Identification: 直接URL入力やフィッシング対策を想定して名前は短く誤読しないものが望ましい、物理デバイスとUAに表示されているデバイスが一致していることが確認できるのが望ましい等
-    - Notice to User and User’s Approval (勝手にcross-originアクセスが発生しないようにユーザ承認が噛むべき) 
-    - Certificate Management: (従来どおり)
-    - Device Discovery: Web service側がDevice URLを知らない場合、discovery機能を持っていても良い。
+    - Guarantee of Device Trustworthiness
+        - PAKEやWeb PKIも候補に入るように。
+    - Device Identification
+        - 直接URL入力やフィッシング対策を想定して名前は短く誤読しないものが望ましい、物理デバイスとUAに表示されているデバイスが一致していることが確認できるのが望ましい等
+    - Notice to User and User’s Approval
+        - (勝手にcross-originアクセスが発生しないようにユーザ承認が噛むべき) 
+    - Certificate Management:
+        - (従来どおり)
+    - Device Discovery:
+        - Web service側がDevice URLを知らない場合、discovery機能を持っていても良い。
 - Non-functional requirements
-    - Security: 証明書発行承認・発行などに縛られないように変更
-    - Privacy: パブリックDNS使わないでもよい、デバイス固有の一意な情報を使わないようにしたほうがよい（証明書を使うなら動的発行にしたほうがよい）等
-    - User Experience: (従来通り)
-    - Availability: イントラネットのみでも使えてよい
-    - Scalability: CTログを緩和する必要があるかも
+    - Security:
+        - 証明書発行承認・発行などに縛られないように変更
+    - Privacy:
+        - パブリックDNS使わないでもよい、デバイス固有の一意な情報を使わないようにしたほうがよい（証明書を使うなら動的発行にしたほうがよい）等
+    - User Experience:
+        - (従来通り)
+    - Availability:
+        - イントラネットのみでも使えてよい
+    - Scalability:
+        - CTログを緩和する必要があるかも
 
 # 3. Requirements
 
